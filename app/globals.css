@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+.page-root {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+}
+.dark {
+  --bg: #0b1220;
+  --card: #081226;
+  --text: #e6eef8;
+}

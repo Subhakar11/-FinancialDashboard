@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.financialdashboard",
+  "appName": "FinancialDashboard",
+  "webDir": "out",
+  "bundledWebRuntime": false
+}
